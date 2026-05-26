@@ -1,0 +1,151 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f2f2f8;
+    color: #23234d;
+}
+
+header {
+    background: #6c63ff;
+    color: #fff;
+    padding: 16px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+header h1 {
+    margin-left: 24px;
+    font-size: 2em;
+    letter-spacing: 2px;
+}
+header nav {
+    margin-right: 24px;
+}
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: 500;
+    transition: border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+}
+header nav a:hover {
+    border-bottom: 2px solid #fff;
+}
+
+.hero {
+    background: linear-gradient(90deg, #a8c0ff 0%, #fbc2eb 100%);
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+}
+.hero h2 {
+    font-size: 2.2em;
+    margin-bottom: 16px;
+}
+.hero .cta-btn {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 14px 32px;
+    background: #6c63ff;
+    color: #fff;
+    border-radius: 28px;
+    text-decoration: none;
+    font-size: 1em;
+    transition: background 0.2s;
+}
+.hero .cta-btn:hover {
+    background: #4834d4;
+}
+
+main {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+#products {
+    margin-top: 40px;
+    text-align: center;
+}
+.product-list {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(80,60,160,0.08);
+    padding: 24px;
+    max-width: 220px;
+    text-align: center;
+}
+.product-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+.product-card h3 {
+    margin-top: 0;
+    color: #6c63ff;
+}
+
+#about, #contact {
+    margin-top: 48px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+form input, form textarea {
+    font-size: 1em;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #aaa;
+}
+form button {
+    background: #6c63ff;
+    color: #fff;
+    border: none;
+    padding: 10px 0;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+form button:hover {
+    background: #4834d4;
+}
+
+footer {
+    background: #23234d;
+    color: #fff;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+    .product-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    header {
+        flex-direction: column;
+    }
+    header h1, header nav {
+        margin: 4px 0;
+    }
+    main {
+        padding: 6px;
+    }
+}
